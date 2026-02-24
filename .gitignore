@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual env
+.venv/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local password storage + logs (DO NOT COMMIT)
+.passman/
+*.log
+log.txt
+master_login.json
+app_password.json
+
+# OS
+.DS_Store
+Thumbs.db
